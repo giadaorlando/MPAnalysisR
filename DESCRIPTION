@@ -1,0 +1,27 @@
+Package: MPAnalysisR
+Type: Package
+Title: Marine Protected Area Analysis Using Satellite Remote Sensing
+Version: 0.1.0
+Authors@R: 
+    person(
+      given = "Giada",
+      family = "Orlando",
+      email = "giada.orlando03@gmail.com",
+      role = c("aut", "cre")
+    )
+Description: Tools for downloading, preprocessing, analysing and comparing
+    satellite-derived environmental indicators in Marine Protected Areas (MPAs).
+    The package provides reproducible workflows for spatial analysis and
+    temporal comparison of marine environmental variables.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Imports:
+    terra,
+    sf,
+    ggplot2,
+    dplyr,
+    tidyr,
+    viridis
