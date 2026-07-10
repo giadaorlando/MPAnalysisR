@@ -24,3 +24,28 @@ load_raster <- function(filepath) {
 
   return(raster)
 }
+#' Load a boundary shapefile
+#'
+#' Reads a boundary shapefile and returns it as an `sf` object.
+#'
+#' @param filepath Character. Path to the shapefile (.shp).
+#'
+#' @return An `sf` object.
+#'
+#' @examples
+#' # boundary <- load_boundary("FloridaKeys.shp")
+#'
+#' @export
+
+load_boundary <- function(filepath) {
+
+  # Check that the file exists
+  if (!file.exists(filepath)) {
+    stop("The specified shapefile does not exist.", call. = FALSE)
+  }
+
+  # Read shapefile
+  boundary <- sf::st_read(filepath, quiet = TRUE)
+
+  return(boundary)
+}
