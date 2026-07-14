@@ -1,0 +1,9 @@
+utils::globalVariables(
+  c(
+    "x",
+    "y",
+    "value",
+    "change",
+    "year"
+  )
+)

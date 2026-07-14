@@ -22,6 +22,5 @@ Imports:
     terra,
     sf,
     ggplot2,
-    dplyr,
-    tidyr,
     viridis
+    
