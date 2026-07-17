@@ -7,17 +7,13 @@
 calculate_percent_change(old_value, new_value)
 }
 \arguments{
-\item{old_value}{Numeric. Initial value.}
+\item{old_value}{Initial numeric value.}
 
-\item{new_value}{Numeric. Final value.}
+\item{new_value}{Final numeric value.}
 }
 \value{
-A numeric percentage change.
+Percentage change.
 }
 \description{
-Calculates percentage change between an initial and a final value.
-}
-\examples{
-calculate_percent_change(20, 25)
-
+Calculate percentage change
 }

@@ -5,26 +5,13 @@
 \title{Calculate summary statistics for a raster}
 \usage{
 summary_statistics(raster)
-
-summary_statistics(raster)
 }
 \arguments{
-\item{raster}{A \code{terra::SpatRaster} object.}
+\item{raster}{A terra::SpatRaster object.}
 }
 \value{
-A data.frame containing summary statistics.
-
-A data frame containing the number of observations, mean, median,
-standard deviation, minimum, and maximum.
+A data frame containing descriptive statistics.
 }
 \description{
-Calculates basic descriptive statistics for a raster.
-
 Calculates basic descriptive statistics for valid raster cells.
-}
-\examples{
-# stats <- summary_statistics(raster)
-
-# stats <- summary_statistics(raster)
-
 }

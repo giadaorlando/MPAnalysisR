@@ -4,22 +4,28 @@
 \alias{plot_indicator}
 \title{Plot an environmental indicator}
 \usage{
-plot_indicator(raster, title = NULL, legend_title = "Value")
+plot_indicator(
+  raster,
+  boundary,
+  title = NULL,
+  legend_title = "Value",
+  limits = NULL
+)
 }
 \arguments{
-\item{raster}{A single-layer \code{terra::SpatRaster}.}
+\item{raster}{A single-layer terra::SpatRaster.}
 
-\item{title}{Optional character title.}
+\item{boundary}{An sf object containing the study-area boundary.}
 
-\item{legend_title}{Optional character legend title.}
+\item{title}{Optional map title.}
+
+\item{legend_title}{Optional legend title.}
+
+\item{limits}{Optional minimum and maximum values for the colour scale.}
 }
 \value{
-A \code{ggplot2} object.
+A ggplot2 object.
 }
 \description{
 Creates a spatial map from a single-layer raster.
-}
-\examples{
-# plot_indicator(raster, title = "SST 2024")
-
 }

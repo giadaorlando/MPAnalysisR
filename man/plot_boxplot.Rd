@@ -2,24 +2,21 @@
 % Please edit documentation in R/plotting.R
 \name{plot_boxplot}
 \alias{plot_boxplot}
-\title{Plot indicator values by year}
+\title{Plot boxplots for temporal comparison}
 \usage{
 plot_boxplot(data, title = NULL, y_label = "Value")
 }
 \arguments{
-\item{data}{A data frame produced by \code{compare_years()}.}
+\item{data}{A data frame produced by compare_years().}
 
-\item{title}{Optional character title.}
+\item{title}{Plot title.}
 
-\item{y_label}{Optional character label for the y-axis.}
+\item{y_label}{Label of the y-axis.}
 }
 \value{
-A \code{ggplot2} object.
+A ggplot2 object.
 }
 \description{
-Creates boxplots for environmental indicator values across multiple years.
-}
-\examples{
-# plot_boxplot(comparison, title = "SST comparison")
-
+Creates a boxplot to compare the distribution of an environmental
+indicator across different years.
 }
