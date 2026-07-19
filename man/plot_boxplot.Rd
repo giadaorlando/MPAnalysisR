@@ -17,6 +17,5 @@ plot_boxplot(data, title = NULL, y_label = "Value")
 A ggplot2 object.
 }
 \description{
-Creates a boxplot to compare the distribution of an environmental
-indicator across different years.
+Plot boxplots for temporal comparison
 }
